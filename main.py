@@ -30,7 +30,7 @@ async def main():
 
         pygame.display.update()
 
-        clock.tick(500)
+        clock.tick(30)
         await asyncio.sleep(0)  # You must include this statement in your main loop. Keep the argument at 0.
 
 
